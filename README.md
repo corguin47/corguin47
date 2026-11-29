@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b0532f,100:a35f24&height=170&section=header&text=Gavin%20Ng%20Qi%20Long&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%2FML%20%26%20Cloud%20Engineering&descSize=16&descAlignY=58" width="100%" alt="Gavin Ng Qi Long, Software Engineer | AI/ML & Cloud Engineering" />
-
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=B0532F&center=true&vCenter=true&width=520&lines=Backend+development+with+Laravel+%26+ReactJS;Machine+learning+%26+MLOps+on+AWS+SageMaker;Cloud+infrastructure+with+AWS+%26+Terraform" alt="Backend development with Laravel and ReactJS, machine learning and MLOps on AWS SageMaker, cloud infrastructure with AWS and Terraform" />
 
 <br />
